@@ -1,0 +1,18 @@
+# Human3R runtime dependencies. Installed by ComfyUI-Manager when this helper
+# pack is added via "Install via Git URL" — a workaround because manually
+# uploaded node folders don't get their requirements.txt auto-installed.
+# torch/torchvision intentionally omitted (never change RunComfy's pinned torch).
+smplx
+roma
+opencv-python-headless
+imageio
+einops
+trimesh
+scipy
+accelerate
+scikit-learn
+h5py
+omegaconf
+hydra-core
+gdown
+huggingface-hub>=0.22
